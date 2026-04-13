@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-gradient-to-b from-[#f5fbf6] via-[#f9fcff] to-[#fff9ef] text-slate-800;
+}
+
+.card-glass {
+  @apply rounded-3xl border border-white/50 bg-white/70 backdrop-blur-sm shadow-soft;
+}
